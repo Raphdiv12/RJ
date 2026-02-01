@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAL - For Princess</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <!-- Placeholder for royalty-free romantic music or user provided link later. -->
+        <!-- Using a placeholder data URI or empty src for now so it doesn't error out visually -->
+        <source src="Wildflowers-chosic.com_.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Music Toggle -->
+    <div class="music-toggle" id="music-toggle">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+        </svg>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section hero">
+            <div class="hero-bg-glow"></div>
+            <div class="content fade-in-up">
+                <p class="subtitle">For My Princess ❤️</p>
+                <h1>VAL</h1>
+                <p class="description">This is a small reminder of how much you mean to me.</p>
+                <button class="btn-gold" id="scroll-cta">For my love… Old lady</button>
+            </div>
+            <div class="scroll-indicator">
+                <span>↓</span>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="section message">
+            <div class="glass-card reveal">
+                <p class="text">
+                    "Every day with you feels like a blessing. The desire to always be with you, your smile, your old
+                    mentality, your heart — they make my world brighter in ways words can’t fully explain… they can
+                    explain partly but you get. This is my way of saying thank you for being you."
+                </p>
+            </div>
+        </section>
+
+        <!-- Reasons Section -->
+        <section id="reasons" class="section reasons">
+            <div class="highlight-card reveal">
+                <h2>Why You?</h2>
+                <p class="text-large">"Your heart, your mind, your beauty, all of you, bae."</p>
+            </div>
+        </section>
+
+        <!-- Proposal Section -->
+        <section id="proposal" class="section proposal">
+            <div class="proposal-container reveal" id="proposal-container">
+                <button id="reveal-btn" class="btn-reveal">Reveal</button>
+                <div id="proposal-content" class="hidden">
+                    <p id="proposal-text" class="proposal-text">So… can I still officially ask?</p>
+                    <div id="proposal-actions" class="hidden actions">
+                        <button id="yes-btn" class="btn-primary">Of course bae, I can’t say no 😌</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing Section -->
+        <section id="closing" class="section closing">
+            <div class="content reveal">
+                <p>"No matter the distance, no matter the time, you have my heart."</p>
+                <p class="signature">Yours, always.</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="noise-overlay"></div>
+    <div id="cursor-dot"></div>
+    <div id="cursor-outline"></div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
